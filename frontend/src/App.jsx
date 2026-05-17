@@ -4,7 +4,7 @@ import JobForm from "./components/JobForm.jsx";
 import CandidateList from "./components/CandidateList.jsx";
 import ShortlistedResult from "./components/ShortlistedResult.jsx";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API = "https://candidate-system-852a.onrender.com";;
 
 export default function App() {
   const [tab, setTab] = useState("match");
